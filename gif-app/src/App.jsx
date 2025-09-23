@@ -1,6 +1,6 @@
 import React from "react";
 import { useState } from "react"
-import Counter from "./counter";
+
 
 
 
@@ -23,12 +23,11 @@ const valor = evento.target.value
     <input  value={valorInput} onChange={onChange}/>
     <h1>Hola bienvenido {valorInput}</h1>
 
-    <div>
-      <Counter />
-    </div>
     </div>
   
 
   )
 }
 export default App
+//api.giphy.com/v1/gifs/search
+//hYgPfLbJtv9mwHqsZm9nFvlxey7krbTE
