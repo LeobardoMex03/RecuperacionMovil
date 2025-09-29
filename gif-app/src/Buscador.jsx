@@ -2,8 +2,8 @@ export const Buscador = ({onSubmit,valorInput,onChange}) =>{
 
 
     return(  
-    <form onSubmit={onSubmit}>
-        <input value={valorInput} onChange={onChange} />
+    <form className='form-buscador' onSubmit={onSubmit}>
+        <input className= "input-buscador" value={valorInput} onChange={onChange} />
     </form>
     )
 }
